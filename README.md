@@ -104,8 +104,8 @@ Contagem conservadora de projetos com evidência verificável por stack. Cada bl
 **[Digiowa](https://github.com/hitawana/Digiowa_app)** · App Android offline-first para aula técnica em escola com pouca conexão: o professor libera o módulo, o aparelho do aluno baixa quando encontra rede e sincroniza as respostas depois. Também é pesquisa em Design Science Research, com hipóteses e métricas definidas antes da coleta.<br />
 `TypeScript` `Expo` `React Native` `Node.js` `PostgreSQL`
 
-**[Profile Analytics · Health](https://github.com/hitawana/Profile_Health)** · Quem corre sobe a planilha e recebe ritmo, evolução e a projeção da próxima prova. O cálculo roda no navegador e tem uma API REST gêmea, conferida com os mesmos casos de teste no CI.<br />
-`JavaScript` `Python` `FastAPI` `GitHub Actions` · [App](https://hitawana.github.io/Profile_Health/) · [API](https://profile-health-api.onrender.com/docs)
+**[Profile Analytics · Health](https://github.com/hitawana/profile-analytics-health)** · Quem corre sobe a planilha e recebe ritmo, evolução e a projeção da próxima prova. O cálculo roda no navegador e tem uma API REST gêmea, conferida com os mesmos casos de teste no CI.<br />
+`JavaScript` `Python` `FastAPI` `GitHub Actions` · [App](https://hitawana.github.io/profile-analytics-health/) · [API](https://profile-health-api.onrender.com/docs)
 
 **[RPA de interoperabilidade escolar](https://github.com/hitawana/RPA_INTEROPERABILIDADE)** · Robô que concilia matrículas entre o sistema acadêmico e a plataforma educacional, corrige o que é seguro e manda os casos ambíguos para revisão humana. TCC nota 10 e artigo no CONCISTEC 2026.<br />
 `UiPath` `C#/.NET` · [Artigo](https://drive.google.com/file/d/1zqF-ijFL9t6fMANF_v6V6kIm8vNt9MEX/view?usp=drive_link)
